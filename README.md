@@ -3,3 +3,5 @@ Repository for the exercise of Laboratory of Bioinformatics I (Module 2)
 
 Emidio Capriotti
 University of Bologna (Italy)
+
+Last update: 2026-12-01
